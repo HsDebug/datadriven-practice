@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/worthy_lemur_6287), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Medium | 2026-10-10 |
+| [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-10-10 |
 
 <!-- datadriven:index:end -->
 
